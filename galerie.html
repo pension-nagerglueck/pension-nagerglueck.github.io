@@ -249,18 +249,30 @@
           border-radius: 20px;
         }
       }
-      .experience-list { list-style: none; padding: 0; margin: 10px 0 25px; }
-  .experience-list li { position: relative; padding-left: 30px; margin: 10px 0; }
-  .experience-list li::before { content: "❀"; position: absolute; left: 0; color: var(--rose); }
-
-  .contact-list { max-width: 590px; margin: 15px auto; }
-  .contact-row { display: grid; grid-template-columns: 150px 1fr; gap: 15px; padding: 15px 0; border-bottom: 1px solid var(--line); }
-  .contact-row dt { font-weight: bold; color: var(--rose-dark); }
-  .contact-row dd { margin: 0; overflow-wrap: anywhere; }
-  .muted { color: #82695e; font-style: italic; }
-  .gallery-note { text-align: center; max-width: 580px; margin: 0 auto; }
-  @media (max-width: 500px) { .contact-row { grid-template-columns: 1fr; gap: 2px; } }
-</style>
+      .experience-list {
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 25px;
+      }
+      .experience-list li {
+        position: relative;
+        padding-left: 30px;
+        margin: 10px 0;
+      }
+      .experience-list li::before {
+        content: "❀";
+        position: absolute;
+        left: 0;
+        color: var(--rose);
+      }
+    
+      .gallery-category { padding: 14px 0 26px; text-align: center; }
+      .gallery-category + .gallery-category { border-top: 1px solid var(--line); padding-top: 36px; }
+      .gallery-category h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.4; }
+      .gallery-category p { margin: 0 auto 18px; max-width: 650px; }
+      .photo-placeholder { display: flex; justify-content: center; align-items: center; gap: 18px; min-height: 150px; border: 1px dashed #c99491; border-radius: 18px; background: #fff8f0; color: var(--rose); font-size: 25px; }
+      .photo-placeholder span { font-size: 18px; font-style: italic; }
+    </style>
   </head>
   <body>
     <header>
@@ -268,8 +280,15 @@
         <a class="brand" href="index.html">Pension Nagerglück ♡</a>
         <div class="links">
           <a href="index.html">Startseite</a>
-          <a href="Pension_Nagerglueck_Preisliste.pdf#zoom=200" target="_blank" rel="noopener noreferrer">Preisliste</a>
-          <a href="ueber-mich.html">Über mich</a>
+          <a
+            href="Pension_Nagerglueck_Preisliste.pdf#zoom=200"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Preisliste</a
+          >
+          <a href="ueber-mich.html"
+            >Über mich</a
+          >
           <a class="active" aria-current="page" href="galerie.html">Galerie</a>
           <a href="kontakt.html">Kontakt</a>
         </div>
@@ -279,18 +298,33 @@
       <section class="hero">
         <div class="top-floral" aria-hidden="true"></div>
         <h1>Galerie</h1>
-        <p class="tagline">Pension Nagerglück · Kleine Seelen, große Verantwortung</p>
+        <p class="tagline">Einblicke in die Pension Nagerglück</p>
       </section>
       <section class="panel">
         <div class="floral left" aria-hidden="true"></div>
         <div class="floral right" aria-hidden="true"></div>
         <div class="floral left lower" aria-hidden="true"></div>
         <div class="floral right lower" aria-hidden="true"></div>
-        <h2>Einblicke in die Pension</h2>
-        <p class="gallery-note">Hier entstehen bald kleine Einblicke in die Pension Nagerglück: Fotos der Räumlichkeiten, Gehege und liebevoll gestalteten Bereiche.</p>
-        <div class="divider" aria-hidden="true">❀ ♡ ❀</div>
-        <p class="emphasis">Unsere Bildergalerie wird bald gefüllt.</p>
-        <p class="gallery-note">Die Bilder werden im Ordner <strong>Fotos</strong> unseres GitHub-Repositories gespeichert und anschließend hier eingebunden.</p>
+        <section class="gallery-category" id="innenbereich">
+          <h2>Pension Innenbereich</h2>
+          <p>Einblicke in die Innenräume der Pension.</p>
+          <div class="photo-placeholder" aria-label="Fotos folgen">❀ <span>Fotos folgen</span> ❀</div>
+        </section>
+        <section class="gallery-category" id="aussenbereich">
+          <h2>Pension Außenbereich</h2>
+          <p>Einblicke in die Außenbereiche der Pension.</p>
+          <div class="photo-placeholder" aria-label="Fotos folgen">❀ <span>Fotos folgen</span> ❀</div>
+        </section>
+        <section class="gallery-category" id="ec-bereich">
+          <h2>Bereich für EC-positive und EC-Kontakttiere sowie Kaninchen mit chronischem Schnupfen</h2>
+          <p>Einblicke in den dafür vorgesehenen Bereich.</p>
+          <div class="photo-placeholder" aria-label="Fotos folgen">❀ <span>Fotos folgen</span> ❀</div>
+        </section>
+        <section class="gallery-category" id="auslaufzimmer">
+          <h2>Auslaufzimmer</h2>
+          <p>Einblicke in das Auslaufzimmer.</p>
+          <div class="photo-placeholder" aria-label="Fotos folgen">❀ <span>Fotos folgen</span> ❀</div>
+        </section>
       </section>
     </main>
     <footer>Pension Nagerglück · Kleine Seelen, große Verantwortung ♡</footer>
