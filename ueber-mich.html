@@ -265,6 +265,31 @@
         left: 0;
         color: var(--rose);
       }
+
+      .certificate-links {
+        display: grid;
+        gap: 12px;
+        max-width: 650px;
+        margin: 24px auto 8px;
+      }
+      .certificate-links a {
+        display: block;
+        text-decoration: none;
+        text-align: center;
+        padding: 14px 18px;
+        border: 1px solid #c99491;
+        border-radius: 14px;
+        background: #fff7f0;
+        color: var(--rose-dark);
+        font-weight: bold;
+        overflow-wrap: anywhere;
+      }
+      .certificate-links a:hover,
+      .certificate-links a:focus-visible {
+        background: var(--rose);
+        color: white;
+        outline-offset: 3px;
+      }
     </style>
   </head>
   <body>
@@ -391,6 +416,38 @@
           Es ist meine Herzensangelegenheit, denn kein Tier ist zu klein, um
           etwas ganz Besonderes zu sein.
         </p>
+        <div class="divider" aria-hidden="true">❀ ♡ ❀</div>
+        <h2>Nachweise &amp; Bescheinigungen</h2>
+        <p>
+          Hier kannst du meine Nachweise und Pflegestellenbescheinigungen
+          einsehen.
+        </p>
+        <div class="certificate-links">
+          <a
+            href="Sachkundenachweis.pdf#zoom=200"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Sachkundenachweis ↗</a
+          >
+          <a
+            href="Pflegestellenbescheinigung_Tierheim_Gernsheim.pdf#zoom=200"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Pflegestellenbescheinigung Tierheim Gernsheim ↗</a
+          >
+          <a
+            href="Pflegestellenbescheinigung_Tierheim_Darmstadt.pdf#zoom=200"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Pflegestellenbescheinigung Tierheim Darmstadt ↗</a
+          >
+          <a
+            href="Pflegestellenbescheinigung_Tierheim_Pfungstadt.pdf#zoom=200"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Pflegestellenbescheinigung Tierheim Pfungstadt ↗</a
+          >
+        </div>
       </section>
     </main>
     <footer>Pension Nagerglück · Kleine Seelen, große Verantwortung ♡</footer>
